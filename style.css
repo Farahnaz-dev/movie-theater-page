@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+  
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: black;
+  position: sticky;
+  top: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: rgb(46, 103, 227);;
+}
+
+
+.hero {
+  height: 70vh;
+  background: url('https://via.placeholder.com/1200x600') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background: rgb(28, 88, 219);
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 10px;
+}
+
+.hero button:hover {
+  background: white;
+  color: rgb(28, 88, 219); 
+}
+
+
+.movies {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.movie-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.movie-card {
+  background: black;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  transition: transform 0.3s;
+}
+
+.movie-card:hover {
+  transition: 2.0s;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.movie-card button {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  background:  rgb(28, 88, 219);
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.movie-card button:hover {
+  transition: 0.3s;
+  background: white;
+  color: rgb(28, 88, 219);
+}
+
+.about {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+}
+
+
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .movie-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero {
+    height: 50vh;
+  }
+}
